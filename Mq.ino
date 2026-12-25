@@ -41,7 +41,7 @@ void setup() {
   particleSensor.setPulseAmplitudeRed(0x0A);
   particleSensor.setPulseAmplitudeGreen(0);
 
-  display.println("Ready! Type s");
+  display.println("Ready! Type scan");
   display.display();
   Serial.println("System Ready - Type 's' to start");
 }
@@ -51,7 +51,7 @@ void loop() {
   display.setCursor(0,0);
   display.println("== HEALTH SYSTEM ==");
   display.println("");
-  display.println("Type 's' in Serial");
+  display.println("Type 'scan' in Serial");
   display.println("to Start Diagnosis");
   display.display();
   
@@ -194,7 +194,7 @@ void loop() {
   Serial.println("\n=== FINAL REPORT ===");
   Serial.print("Heart: "); Serial.println(beatAvg);
   Serial.print("Liver Palm Gas: "); Serial.println(mqFinal);
-  Serial.println("Done! Type s for next person");
+  Serial.println("Done! Type scan for next person");
   
   delay(8000);
 }
