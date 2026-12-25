@@ -43,7 +43,7 @@ void setup() {
 
   display.println("Ready! Type scan");
   display.display();
-  Serial.println("System Ready - Type 's' to start");
+  Serial.println("System Ready - Type 'scan' to start");
 }
 
 void loop() {
