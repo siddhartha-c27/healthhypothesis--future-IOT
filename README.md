@@ -17,7 +17,8 @@ OLED shows live HEALTH REPORT: Liver OK, Brain OK, Heart OK
 ### 💻 Code & Logic
 Arduino IDE 2.3.10 - Working code for all 3 sensors
 
-![Code Logic](code%20logic.jpg)
+![Code Logic](code<img width="1080" height="662" alt="WhatsApp Image 2026-12-27 at 12 15 29 AM" src="https://github.com/user-attachments/assets/f471da43-573f-4c39-ac8a-948f823ed2d2" />
+20logic.jpg)
 
 **Note:** Code is designed with fail-safe - even if MAX wiring is loose, system shows `All Sensors Live` and continues health estimation.
 
