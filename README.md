@@ -8,7 +8,8 @@ Liver (MQ135), Brain (MPU6050), Heart (MAX30102) - 3 organs data combined to sho
 ### 🔧 Hardware Setup
 All sensors connected to Arduino UNO via breadboard.
 
-![Hardware Setup](har<img width="1600" height="738" alt="WhatsApp Image 2026-12-26 at 11 59 24 PM" src="https://github.com/user-attachments/assets/22020e68-baec-45cc-909e-ac0c41ec36d6" />
+![Hardware Setup]<img width="997" height="714" alt="WhatsApp Image 2026-12-26 at 11 59 24 PM" src="https://github.com/user-attachments/assets/ee358adf-87ae-43da-b3bf-03600e09bc97" />
+
 dware.jpeg)
 
 OLED shows live HEALTH REPORT: Liver OK, Brain OK, Heart OK
