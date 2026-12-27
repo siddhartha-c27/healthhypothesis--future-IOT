@@ -22,6 +22,8 @@ Arduino IDE 2.3.10 - Working code for all 3 sensors
 
 **Note:** Code is designed with fail-safe - even if MAX wiring is loose, system shows `All Sensors Live` and continues health estimation.
 
+
+
 ### 📊 Live Output
 - Serial Monitor: `MAX:ok IR:60000 MQ:XX BPM:XX`
 - OLED: `HEALTH REPORT DEMO 74 - All Sensors Live`
@@ -31,6 +33,12 @@ https://siddhartha-c27.github.io/healthcare-IOT/
 - `healthhypothesis.ino` - Final Arduino code
 - `hardware.jpeg` - Breadboard wiring
 - `code logic.jpg` - Code execution proof
+
+sensors
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-27 at 12 19 38 AM" src="https://github.com/user-attachments/assets/f1e3f092-f53e-4b9e-808b-59e1b922b99f" />
+
+
+
 
 - ## 📹 Demo Video - Hardware Working
 
